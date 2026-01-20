@@ -1,2 +1,2 @@
 # EmailSpamClassifier
-In this project we are going to Classify Email Spams using python , sklearn , imblearn
+In this project we are going to Classify Email Spams using python , sklearn , imblearn so i bet u will be having lots of fun doing this with us .
